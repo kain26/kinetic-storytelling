@@ -32,7 +32,12 @@ Treat the example's brand, trading rules, numbers, and bird motif as specific to
 - **Structure and protection.** In the iron condor example, the two short strikes define the inner range. The outer options appear and the wings extend to their strikes. Keep positions and colors consistent. Show the pointer entering the target zone before displaying the outcome.
 - **Language and count.** For a 5–7–5 haiku example, light up three rows of dots. Pause after the third row, then name the pattern. For a cache hit, let a second identical request return early along a familiar path.
 - **Shapes already present in data.** Follow a local detail, widen the view, and illuminate a meaningful point in place. Preserve the original values, order, scale, and time alignment. Mark simulated paths as illustrative.
-- **Closing shot.** Bring the opening object back with a new purpose. Give the viewer a beat to recognize it before introducing a title or credit.
+- **Closing shot.** Bring the opening object back with a new purpose. Let the viewer recognize it, then reveal the takeaway and the author credit. Once the animation settles, hold the complete composition at full brightness for 3 seconds by default, longer if needed for reading. Let the music decay over the still image. Never fade or cut to black, even for a single trailing frame.
+
+## Cover and credit
+
+- Export a separate 16:9 landscape cover, normally 1920 × 1080, even for a vertical film. Compose the title and the key visual for the wide frame so the idea reads at thumbnail size.
+- Set the author credit exactly as `by 麥麥期權` on both the cover and the closing composition. Keep the lowercase English prefix and Traditional Chinese characters in every caption language. Place the credit inside the safe area, clear of data labels and smaller than the title.
 
 ## Pace the edit and score
 
@@ -43,5 +48,5 @@ For new work, default to short declarative captions and a sparse instrumental sc
 ## Revise and verify
 
 - For a finished MP4, inspect the entrance, motion, settled frame, and exit of each affected element. Patch only the relevant area. Match its position, occlusion, scale, glow, and opacity. Update linked legends, labels, and animation endpoints together. Copy unaffected audio and embedded artwork when possible. Save a new version.
-- For a finished film, deliver a playable MP4 and a matching cover unless the user specifies another format. H.264 with yuv420p and AAC is a practical default. Preserve source dimensions and frame rate for revisions. Select a cover that communicates the idea on its own.
-- Decode the full export. Inspect both sides of transitions, the busiest frame, and the ending at phone width. Check duration, sound, timing, and key figures. Report what was verified and distinguish listening from level measurement.
+- For a finished film, deliver a playable MP4 and a matching cover unless the user specifies another format. H.264 with yuv420p and AAC is a practical default. Preserve source dimensions and frame rate for revisions. Check the cover dimensions and inspect the credit on both the cover and the closing shot at phone width.
+- Decode the full export. Inspect both sides of transitions, the busiest frame, and the ending at phone width. Compare the start of the final hold with the last decoded video frame. Confirm the takeaway and credit stay fully visible through the end, with no dimming or black frames. Check duration, sound, timing, and key figures. Report what was verified and distinguish listening from level measurement.
