@@ -1,10 +1,10 @@
-# Apple Aesthetic Video
+# Kinetic Storytelling
 
 A Codex skill for making dark, typography-led explainers. Start with a relationship the audience can see, then let one moving object carry the story.
 
-[![An outlined condor opens its wings, the outer strikes appear, and a pointer moves into the target zone.](examples/preview.gif)](https://raw.githubusercontent.com/kain26/apple-aesthetic-video/main/examples/iron-condor.mp4)
+[![An outlined condor opens its wings, the outer strikes appear, and a pointer moves into the target zone.](examples/preview.gif)](https://raw.githubusercontent.com/kain26/kinetic-storytelling/main/examples/iron-condor.mp4)
 
-**[Watch the full film with sound](https://raw.githubusercontent.com/kain26/apple-aesthetic-video/main/examples/iron-condor.mp4)** · [Browse the ten-frame storyboard](references/iron-condor.jpg) · [Read the skill](SKILL.md)
+**[Watch the full film with sound](https://raw.githubusercontent.com/kain26/kinetic-storytelling/main/examples/iron-condor.mp4)** · [Browse the ten-frame storyboard](references/iron-condor.jpg) · [Read the skill](SKILL.md)
 
 ## Example film · Iron Condor Intraday Framework
 
@@ -26,17 +26,15 @@ The film inspired the skill. Its trading examples belong to the original product
 Clone the repository into your personal Codex skills directory.
 
 ```sh
-git clone https://github.com/kain26/apple-aesthetic-video.git ~/.codex/skills/apple-aesthetic-video
+git clone https://github.com/kain26/kinetic-storytelling.git ~/.codex/skills/kinetic-storytelling
 ```
 
-For a lightweight installation, copy just `SKILL.md`, `agents/`, and `references/` into `~/.codex/skills/apple-aesthetic-video/`. The files under `examples/` are for previewing the film.
+For a lightweight installation, copy just `SKILL.md`, `agents/`, and `references/` into `~/.codex/skills/kinetic-storytelling/`. The files under `examples/` are for previewing the film.
 
 ## Try it in Codex
 
-> Use $apple-aesthetic-video to make a 45-second film about a cache hit. Follow the first request all the way to the database. Let the second one come home early. Use English captions and a sparse electronic score.
+> Use $kinetic-storytelling to make a 45-second film about a cache hit. Follow the first request all the way to the database. Let the second one come home early. Use English captions and a sparse electronic score.
 
-> Use $apple-aesthetic-video to revise the supplied MP4. Update the threshold and its label together, preserve the moving pointer and original audio, and export a new version.
+> Use $kinetic-storytelling to revise the supplied MP4. Update the threshold and its label together, preserve the moving pointer and original audio, and export a new version.
 
 The skill provides creative direction, shot design, and export checks. Rendering requires a video-capable environment such as FFmpeg with a graphics or animation tool. The reference film uses Traditional Chinese. You can request any language, aspect ratio, or soundtrack.
-
-Independent project inspired by Apple keynote presentations. Apple has no affiliation with this project.

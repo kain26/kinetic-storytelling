@@ -1,9 +1,9 @@
 ---
-name: apple-aesthetic-video
-description: "Create, re-edit, or critique Apple keynote-inspired motion graphics with dark backgrounds, kinetic typography, and animated data. Use for requests for Apple-style video, or the visual language of the MM Options Lab Iron Condor film. Best suited to finance, technology, and product stories."
+name: kinetic-storytelling
+description: "Create, re-edit, or critique cinematic motion graphics with dark backgrounds, kinetic typography, and animated data. Use when the user asks for visual storytelling through motion, a minimalist product reveal, or the style of the MM Options Lab Iron Condor film. Best suited to finance, technology, and product stories."
 ---
 
-# Apple Aesthetic Video
+# Kinetic Storytelling
 
 Turn one relationship into an action the viewer can follow. Borrow the pacing, negative space, and visual focus of a product reveal. Let the subject determine the shape, language, and visual identity of the film.
 
