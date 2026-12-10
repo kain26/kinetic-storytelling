@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apple Aesthetic Video"
+  short_description: "Design cinematic explainers with type, motion, and data"
+  default_prompt: "Use $apple-aesthetic-video to turn this topic into a short film whose motion explains the idea."
